@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Durga Clinic & CSC Center</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>DURGA CLINIC & CSC CENTER</h1>
+<p>All Medical & CSC Services Available</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+<h2>Welcome To Durga Clinic</h2>
+<p>यहाँ सभी प्रकार की दवाइयाँ और CSC सेवाएँ उपलब्ध हैं।</p>
+<a class="btn" href="https://wa.me/919334813271">Book on WhatsApp</a>
+</section>
+
+<!-- Services -->
+<section id="services" class="container">
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="box">
+<h3>Medical Store</h3>
+<p>सभी प्रकार की दवाइयाँ उपलब्ध हैं।</p>
+</div>
+
+<div class="box">
+<h3>CSC Services</h3>
+<p>PAN Card, Aadhar, Online Form</p>
+</div>
+
+<div class="box">
+<h3>Health Checkup</h3>
+<p>Basic Health Services Available</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact" class="container">
+<h2>Contact Us</h2>
+<p>📞 9334813271</p>
+<p>📍 Mithapur, Bihar</p>
+
+<iframe 
+src="https://maps.google.com/maps?q=Mithapur%20Bihar&output=embed">
+</iframe>
+
+</section>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/919334813271" class="whatsapp">💬</a>
+
+<footer>
+<p>© 2026 Durga Clinic & CSC Center</p>
+</footer>
+
+</body>
+</html>
